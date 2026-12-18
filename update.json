@@ -1,0 +1,8 @@
+{
+  "version": "v1.3.1",
+  "versionCode": 131,
+  "zipUrl": "https://github.com/Xavier-beaucoup/aurora-doze/releases/download/v1.3.1/aurora-doze-1.3.1.zip",
+  "changelog": "https://raw.githubusercontent.com/Xavier-beaucoup/aurora-doze/main/changelog.md",
+  "sha256": "254095eba0ed176dafe3e1777e81257166d9cef73ece3657854d0987ce9a74e8",
+  "notes": "The update link is built in (clearing the field in Settings goes back to it).  "
+}
