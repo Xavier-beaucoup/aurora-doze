@@ -1,8 +1,8 @@
 {
-  "version": "v1.3.1",
-  "versionCode": 131,
-  "zipUrl": "https://github.com/Xavier-beaucoup/aurora-doze/releases/download/v1.3.1/aurora-doze-1.3.1.zip",
+  "version": "v1.5.0",
+  "versionCode": 150,
+  "zipUrl": "https://github.com/Xavier-beaucoup/aurora-doze/releases/download/v1.5.0/aurora-doze-1.5.0.zip",
   "changelog": "https://raw.githubusercontent.com/Xavier-beaucoup/aurora-doze/main/changelog.md",
-  "sha256": "254095eba0ed176dafe3e1777e81257166d9cef73ece3657854d0987ce9a74e8",
-  "notes": "The update link is built in (clearing the field in Settings goes back to it).  "
+  "sha256": "abd8d4a020002d900c048554ecbcdc27cd41a30c212831ad8351b079b2cdf222",
+  "notes": "Fixed: the profile moving to the next one by itself. The Action button used to cycle the profile on every tap; it now only shows the status Profile changes are now logged with their source (ui, cli or automation) New Live card: GMS CPU, accurate RAM (PSS), processes, battery with"
 }
